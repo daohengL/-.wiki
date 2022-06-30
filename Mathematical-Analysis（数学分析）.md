@@ -4,4 +4,4 @@
 
 
 
-二，级数：series。     幂级数：power series
+二，级数：series。     幂级数：power series。    无穷级数：infinite series
