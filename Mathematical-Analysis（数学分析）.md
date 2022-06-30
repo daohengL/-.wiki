@@ -1,4 +1,5 @@
 一，积分：integral.   不定积分：indefinite integral    定积分：definite integral。    计算：evaluate
+积分：integrate
  
 
 
